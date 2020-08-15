@@ -1,4 +1,4 @@
-**Grafo principal **
+**Grafo principal**
 
 La estructura de datos utilizada para el manejo y control de las rutas o conexiones entre estaciones fue un grafo. Los nodos o vértices del mismo son precisamente las estaciones, las cuales pueden tener un número indefinido de conexiones hacia otras estaciones. Cada una de estas conexiones son no dirigidas o bidireccionales; es decir, si existe una conexión que permita ir de una estación A a una estación B, entonces también deberá ser posible ir de B hacia A.
 
