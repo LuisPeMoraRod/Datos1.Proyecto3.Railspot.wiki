@@ -4,7 +4,7 @@ Cada vez que un usuario desee comprar un tiquete, deberá especificar la estaci�
 
 ***
 
-**Acceso al grafo principal*
+**Acceso al grafo principal**
 
 Cada vez que el REST API obtiene una petición, se genera una instancia de la clase del servicio al cual se accede. Por lo tanto, hay muchas instancias que deberán de acceder al grafo que almacena la información del server. Se requiere que el grafo almacene la información de forma estática por lo que debería de tener una única instancia. Para solucionar el problema de las múltiples intancias de las clases del server con cada petición, se utilizó un patrón de diseño creacional de tipo Singleton para que cada vez que se necesite obtener una ruta o los tiquetes asociados a una estación, se acceda a una única instancia general.
 
